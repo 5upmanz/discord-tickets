@@ -1,0 +1,29 @@
+{
+  "name": "discord-ticket-system",
+  "version": "1.0.0",
+  "description": "Discord Ticket System with Web Dashboard",
+  "private": true,
+  "workspaces": [
+    "bot",
+    "backend",
+    "frontend",
+    "shared"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd bot && npm install && cd ../backend && npm install && cd ../frontend && npm install && cd ../shared && npm install",
+    "dev:bot": "cd bot && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:bot\" \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "keywords": [
+    "discord",
+    "ticket-system",
+    "dashboard"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

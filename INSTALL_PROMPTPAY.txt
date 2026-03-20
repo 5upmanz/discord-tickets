@@ -1,0 +1,4 @@
+# Install PromptPay QR Code Generator
+
+cd backend
+npm install promptpay-qr qrcode
